@@ -1,0 +1,10 @@
+name: Devops Onboarding Workflow
+
+on: [push] # This triggers the action every time you push code
+
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Run a one-line script
+        run: echo "Hello, WCD Bank DevOps Team!"
